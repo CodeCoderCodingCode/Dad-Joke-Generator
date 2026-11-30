@@ -57,7 +57,7 @@ async function searchJoke() {
 
     try {
         // API-Abfrage für die Suche nach einem Witz basierend auf dem Suchbegriff
-        const response = await fetch(`https://icanhazdadjoke.com/search?term=${searchTerm}`, {
+        const response = await fetch(`https://icanhazdadjoke.com/search?term=${encodeURIComponent(searchTerm)}`, {
             headers: {
                 'Accept': 'application/json',  // Wir möchten die Antwort im JSON-Format
             },
